@@ -4,11 +4,8 @@ bower_components
 dist/
 .DS_Store
 .env
-.env.build
-.env*.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*
+!.env.example
 jspm_packages/
 logs
 *.log
