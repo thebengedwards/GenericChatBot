@@ -1,4 +1,4 @@
-# Generic Discord Bot
+# GenericChatBot
 
 A minimal Discord Gateway bot built with TypeScript and discord.js. It currently
 provides one slash command: `/ping`.
@@ -22,8 +22,8 @@ registration.
 
 ## Docker and Render
 
-Build with `docker build -t generic-discord-bot .` and run with
-`docker run --env-file .env generic-discord-bot`. Register commands separately
+Build with `docker build -t generic-chat-bot .` and run with
+`docker run --env-file .env generic-chat-bot`. Register commands separately
 using the local steps above or the image with `node dist/register-commands.js`
 as its command.
 
